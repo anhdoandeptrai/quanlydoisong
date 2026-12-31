@@ -1,16 +1,38 @@
 # quanlydoisong
 
-A new Flutter project.
+Personal life-management mobile application built with **Flutter**, **GetX**, **Firebase**, and local **Hive** storage.
+
+> *Personal project.*
+
+## Tech Stack
+
+- **Framework & Language:** Flutter, Dart (`SDK >= 3.4.3`)
+- **State Management & Routing:** GetX
+- **Backend & Cloud:** Firebase Core, Firebase Auth (with Google Sign-In), Cloud Firestore, Firebase Storage, Firebase Cloud Messaging
+- **Local Storage & Utilities:** Hive (`hive_flutter`), Shared Preferences, `flutter_local_notifications`, `intl`, `excel`
+- **Charts, Calendar & AI:** `fl_chart`, `syncfusion_flutter_gauges`, `percent_indicator`, `table_calendar`, `google_generative_ai`, `lottie`
+
+## Project Structure
+
+```text
+lib/
+├── bingdings/       # GetX dependency bindings
+├── blockchain/      # Experimental blockchain modules
+├── controllers/     # GetX controllers
+├── models/          # Data models
+├── repository/      # Data access layer
+├── services/        # Firebase, notifications, and external services
+├── utils/           # Helpers and utilities
+├── view/            # UI screens and widgets
+├── firebase_options.dart
+└── main.dart
+```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+> Configure your own Firebase project (`firebase_options.dart` and platform config files) before running against cloud services.
